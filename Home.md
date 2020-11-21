@@ -1,1 +1,1 @@
-Welcome to the kyahaha-server wiki!
+# Base URI: http://52.78.212.95:3000/api/
